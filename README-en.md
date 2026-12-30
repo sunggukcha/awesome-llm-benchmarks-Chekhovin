@@ -320,7 +320,7 @@ For more information, please refer to *[What do “economic value” benchmarks 
 
 - TickCUA Boards ([paper](https://arxiv.org/abs/2612.44286), [dataset](https://huggingface.co/datasets/sungguk/TickCUA-Boards))
 
-  An agent watches a job list for the first or last failure or success. Reversing the alerts changes the target after sorting but leaves the final screen identical. A pair counts only if both first actions pick the correct row within 600 ms of activation.
+  An agent watches a job list for the first or last failure or success. Reversing the alerts changes the target after sorting but leaves the final screen identical. In both trials, the first click must select the correct row within 600 ms after the buttons become enabled.
 
 - Cua-Bench ([cua.ai/cuabench](https://cua.ai/cuabench)) (manually designed and reviewed tasks)
 
@@ -638,7 +638,7 @@ When testing various OCR models, their performance varies significantly across d
 
 - AICC Bench ([paper](https://arxiv.org/abs/2612.30293), [data and scoring scripts](https://huggingface.co/datasets/sungguk/aicc-bench))
 
-  In a full-duplex call, the evidence already returned to the assistant determines whether a follow-up needs a new search. The benchmark distinguishes time to first speech from time to a correct spoken answer. The primary comparison uses 932 held-out calls.
+  In a full-duplex call, the evidence already returned to the assistant determines whether a follow-up needs a new search. The benchmark measures when the assistant starts speaking and when the caller hears the correct answer. The primary comparison uses 932 held-out calls.
 
 - τ-voice ([taubench.com/#leaderboard?benchmark=voice](https://taubench.com/#leaderboard?benchmark=voice))
 
