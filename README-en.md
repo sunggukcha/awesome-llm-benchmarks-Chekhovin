@@ -318,6 +318,10 @@ For more information, please refer to *[What do “economic value” benchmarks 
 
 ### Visual Localization & GUI Agents
 
+- TickCUA Boards ([paper](https://arxiv.org/abs/2612.44286), [dataset](https://huggingface.co/datasets/sungguk/TickCUA-Boards))
+
+  An agent watches a job list for the first or last failure or success. Reversing the alerts changes the target after sorting but leaves the final screen identical. A pair counts only if both first actions pick the correct row within 600 ms of activation.
+
 - Cua-Bench ([cua.ai/cuabench](https://cua.ai/cuabench)) (manually designed and reviewed tasks)
 
   Tailored for the electrical engineering field, this benchmark evaluates AI agents’ ability to perform complex tasks on desktop computers primarily via keyboard and mouse, or on mobile devices using touchscreen interactions. It includes 25 KiCad circuit design tasks crafted by experts; KiCad is a comprehensive electronic design automation suite featuring extensive shortcut commands, multiple interconnected editors, and numerous modal dialog boxes. Cua-Bench consists of three components:
@@ -631,6 +635,10 @@ When testing various OCR models, their performance varies significantly across d
   The first systematic multi-turn evaluation benchmark for interactive video world models, containing 289 test cases and 1,058 interaction rounds. Each use case specifies a world scenario and a multi-turn interaction sequence, covering diverse scenes, styles, topics, and both first- and third-person perspectives. It includes four types of interactions: navigation, subject actions, event editing, and perspective switching. For navigation tasks, WBench integrates text, six-degree-of-freedom poses, and discrete action controls, enabling evaluation of models with different native input interfaces.
 
 ### Speech Recognition and Interaction
+
+- AICC Bench ([paper](https://arxiv.org/abs/2612.30293), [data and scoring scripts](https://huggingface.co/datasets/sungguk/aicc-bench))
+
+  In a full-duplex call, the evidence already returned to the assistant determines whether a follow-up needs a new search. The benchmark distinguishes time to first speech from time to a correct spoken answer. The primary comparison uses 932 held-out calls.
 
 - τ-voice ([taubench.com/#leaderboard?benchmark=voice](https://taubench.com/#leaderboard?benchmark=voice))
 

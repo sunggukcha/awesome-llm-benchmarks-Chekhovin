@@ -313,6 +313,10 @@ epoch.ai对benchmark进行第三方质量检测（[epoch.ai/benchmarks/search?re
 
 ### 视觉定位与Gui智能体
 
+- TickCUA Boards（[论文](https://arxiv.org/abs/2612.44286)、[数据集](https://huggingface.co/datasets/sungguk/TickCUA-Boards)）
+
+  观察任务列表上短暂出现的告警，排序后选中最先或最后失败或成功的任务。反转告警顺序后，最终画面相同，但目标行会改变。只有两次试验都在按钮解锁后 600 毫秒内首次选对行，才算这一对成功。
+
 - Cua-Bench（[cua.ai/cuabench](https://cua.ai/cuabench)）（人工设计和审查任务）
 
   面向电气工程领域，用于评估 AI 智能体主要借助键盘和鼠标在台式电脑上，或主要利用触摸屏在移动设备上完成复杂任务的能力。包含 25 个由专家编写的 KiCad 电路图绘制任务（KiCad 是一套完整的电子设计自动化套件，拥有密集的快捷键语法、多个相互关联的编辑器以及大量模态对话框）。由三个部分组成：
@@ -605,6 +609,10 @@ epoch.ai对benchmark进行第三方质量检测（[epoch.ai/benchmarks/search?re
   首个面向交互式视频世界模型的系统性多轮评测基准，包含 289 个测试案例和 1058 个交互轮次。每个用例均指定了一个世界场景和一段多轮交互序列，覆盖多样的场景、风格、主题以及第一、第三人称视角，同时包含导航、主体动作、事件编辑和视角切换四种交互类型。在导航任务中，WBench 整合了文本、六自由度位姿和离散动作控制，可对拥有不同原生输入接口的模型进行评估。
 
 ### 语音识别与交互
+
+- AICC Bench（[论文](https://arxiv.org/abs/2612.30293)、[数据和评测脚本](https://huggingface.co/datasets/sungguk/aicc-bench)）
+
+  在全双工通话中，根据助手已经收到的证据，判断追问是否需要再次检索。评测还区分开始发声和来电者听到正确答案的时间。主实验使用 932 通留出测试电话。
 
 - τ-voice（[taubench.com/#leaderboard?benchmark=voice](https://taubench.com/#leaderboard?benchmark=voice)）
 
